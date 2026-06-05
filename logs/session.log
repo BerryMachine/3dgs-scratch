@@ -1,0 +1,1 @@
+[2026-06-05 10:35] [BUILDER] Verified Phase-1 chain (test_render_forward + test_overfit_single_image, 6 passed) and added scripts/overfit_image.py for the visual overfit check (lego: 6.96->29.38 dB, fig saved). Phase 1 complete. Files changed: scripts/overfit_image.py, PROJECT.md. Tests written: no (used existing).

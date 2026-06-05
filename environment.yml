@@ -1,0 +1,27 @@
+name: gsplat-scratch
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - pytorch-cuda=12.1
+  - pip
+  - pip:
+      - numpy
+      - imageio
+      - pillow
+      - tqdm
+      - einops
+      - hydra-core
+      - omegaconf
+      - wandb
+      - lpips
+      - ruff
+      - mypy
+      - pytest
+      # Phase 2 accelerator (gsplat / diff-gaussian-rasterization / custom CUDA)
+      # added once that decision is made — see PROJECT.md Open Questions.

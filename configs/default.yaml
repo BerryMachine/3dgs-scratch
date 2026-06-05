@@ -1,0 +1,21 @@
+defaults:
+  - model: gaussians
+  - training: vanilla
+  - _self_
+
+seed: 0
+device: cuda
+
+# Scene is selected at the CLI, e.g. `scene=lego`; see paths.data_root.
+scene: lego
+
+paths:
+  data_root: data/raw          # nerf_synthetic/<scene> lives here
+  output_dir: outputs
+
+wandb:
+  project: 3dgs-scratch
+  entity: null                 # TODO: set to your W&B username
+  mode: online                 # online | offline | disabled
+
+background: [1.0, 1.0, 1.0]     # white bg (NeRF-synthetic convention)

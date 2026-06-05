@@ -1,0 +1,5 @@
+# Gaussian model parameters (Kerbl et al. 2023, §4)
+sh_degree: 3                 # max SH degree (16 coeffs/channel)
+init:
+  num_points: 100000         # random cube init (no COLMAP SfM for synthetic)
+  extent_scale: 1.0          # cube half-extent as a fraction of scene extent

@@ -1,0 +1,20 @@
+# Data and outputs
+data/
+outputs/
+wandb/
+
+# Dotfiles and hidden files
+.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.eggs/
+dist/
+build/
+*.so
+
+# Keep tracked dotfiles
+!.gitignore

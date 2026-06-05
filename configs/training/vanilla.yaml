@@ -1,0 +1,30 @@
+# Vanilla 3DGS training (graphdeco defaults; Kerbl et al. 2023 §5)
+iterations: 30000
+lambda_dssim: 0.2            # loss = (1-λ)L1 + λ D-SSIM (Eq. 7)
+
+sh_increase_interval: 1000   # +1 SH degree every N iters, up to model.sh_degree
+
+lr:
+  position_init: 1.6e-4
+  position_final: 1.6e-6     # exp decay over training
+  sh_dc: 2.5e-3
+  sh_rest_div: 20            # sh_rest lr = sh_dc / 20
+  opacity: 0.05
+  scaling: 5.0e-3
+  rotation: 1.0e-3
+
+density:                     # adaptive density control (§5.2)
+  start_iter: 500
+  end_iter: 15000
+  interval: 100
+  grad_threshold: 2.0e-4     # densify where mean view-space pos grad > τ
+  split_scale_div: 1.6
+  prune_opacity: 0.005
+  opacity_reset_interval: 3000
+
+eval:
+  interval: 5000             # render+metric on test split every N iters
+  log_images: true
+
+checkpoint:
+  interval: 7000
